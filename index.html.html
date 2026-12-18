@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Abdulrahman Muhammad Lawal | Product Designer Portfolio</title>
+<meta name="claude:search" content="Personal portfolio website of Abdulrahman Muhammad Lawal, a product designer and Python-certified developer with a geology degree, based in Abuja. Four pages: Home, Projects, About and Contact. Light and dark themes with a topographic contour-line motif.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#EEF1F2;--surf:#FFFFFF;--ink:#13212B;--mut:#546671;--line:#D3DBE0;--acc:#1E7A6C;--acc2:#B9782A;--on:#FFFFFF;color-scheme:light;
+--disp:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--body:"Instrument Sans","Segoe UI",system-ui,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0E161C;--surf:#15212A;--ink:#E6ECEF;--mut:#93A3AD;--line:#24343F;--acc:#4CC3AE;--acc2:#E0A04F;--on:#0E161C;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0E161C;--surf:#15212A;--ink:#E6ECEF;--mut:#93A3AD;--line:#24343F;--acc:#4CC3AE;--acc2:#E0A04F;--on:#0E161C;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 var(--body);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:6px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{position:relative;max-width:1080px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{font:700 19px var(--disp);text-decoration:none;letter-spacing:-.01em}
+nav{display:flex;gap:4px}
+nav a{position:relative;text-decoration:none;padding:8px 14px;border-radius:999px;color:var(--mut);font-weight:500;font-size:15px;transition:color .25s,background .25s}
+nav a:hover{color:var(--ink);background:color-mix(in srgb,var(--acc) 12%,transparent)}
+nav a.on{color:var(--on);background:var(--ink)}
+main{max-width:1080px;margin:0 auto;padding:0 24px}
+.page{display:none;padding:56px 0 72px}
+.page.on{display:block;animation:in .5s cubic-bezier(.2,.7,.2,1)}
+@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+h1,h2,h3{font-family:var(--disp);letter-spacing:-.02em;line-height:1.08;margin:0}
+h1{font-size:clamp(38px,6.4vw,72px);font-weight:700;max-width:14ch}
+h2{font-size:clamp(30px,4.4vw,46px);font-weight:700}
+h3{font-size:22px;font-weight:700}
+p{margin:0 0 1em;max-width:62ch}
+.lead{font-size:clamp(18px,2.2vw,21px);color:var(--mut);margin-top:22px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;border:1.5px solid var(--ink);transition:transform .25s,background .25s,color .25s,box-shadow .25s;cursor:pointer;font-family:var(--body);background:none;color:var(--ink)}
+.btn.fill{background:var(--ink);color:var(--on)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 8px 0 -2px var(--acc)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center;min-height:60vh}
+.map{width:100%;height:auto;color:var(--acc)}
+.map path{fill:none;stroke:currentColor;stroke-width:1.3;stroke-linecap:round;stroke-dasharray:var(--l);stroke-dashoffset:var(--l);animation:draw 2.4s ease forwards}
+.map path:nth-child(3n){color:var(--acc2)}
+@keyframes draw{to{stroke-dashoffset:0}}
+.strip{display:flex;flex-wrap:wrap;gap:10px;margin-top:44px;padding-top:26px;border-top:1px solid var(--line)}
+.chip{padding:6px 14px;border:1px solid var(--line);border-radius:999px;font-size:14px;color:var(--mut);background:var(--surf);transition:border-color .25s,color .25s,transform .25s}
+.chip:hover{border-color:var(--acc);color:var(--ink);transform:translateY(-2px)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:22px;margin-top:40px}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .3s,box-shadow .35s}
+.card:hover{transform:translateY(-6px);border-color:var(--acc);box-shadow:0 18px 40px -22px var(--acc)}
+.thumb{height:190px;background:color-mix(in srgb,var(--acc) 9%,var(--bg));position:relative;overflow:hidden;display:grid;place-items:center}
+.body{padding:22px 24px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
+.meta{font-size:14px;color:var(--mut)}
+.body p{margin:0;font-size:16px}
+.body ul{margin:4px 0 0;padding-left:18px;font-size:15.5px;color:var(--mut)}
+.body li{margin-bottom:4px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:10px}
+.tags span{font-size:13px;font-weight:600;color:var(--acc);background:color-mix(in srgb,var(--acc) 12%,transparent);padding:4px 10px;border-radius:8px}
+.phone{width:84px;height:148px;border:3px solid var(--ink);border-radius:16px;background:var(--surf);padding:10px 8px;display:flex;flex-direction:column;gap:7px;transition:transform .5s}
+.phone i{display:block;height:14px;border-radius:5px;background:var(--line);transition:background .4s,transform .4s}
+.phone i:first-child{height:28px;background:var(--acc)}
+.card:hover .phone{transform:rotate(-6deg) scale(1.06)}
+.card:hover .phone i:nth-child(2){background:var(--acc2);transform:translateX(5px)}
+.card:hover .phone i:nth-child(3){transform:translateX(-5px)}
+.vid{width:190px;height:106px;border:3px solid var(--ink);border-radius:12px;background:var(--surf);position:relative}
+.vid::before{content:"";position:absolute;left:50%;top:44%;transform:translate(-35%,-50%);border-left:22px solid var(--acc);border-top:14px solid transparent;border-bottom:14px solid transparent;transition:transform .35s}
+.vid::after{content:"";position:absolute;left:12px;bottom:10px;height:5px;width:20%;border-radius:3px;background:var(--acc2);transition:width .9s ease}
+.card:hover .vid::after{width:calc(100% - 24px)}
+.card:hover .vid::before{transform:translate(-35%,-50%) scale(1.25)}
+.stack{position:relative;width:150px;height:110px}
+.stack b{position:absolute;inset:0;border:3px solid var(--ink);border-radius:12px;background:var(--surf);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.stack b:nth-child(1){transform:translate(-8px,8px);background:var(--acc2)}
+.stack b:nth-child(2){transform:translate(0,0);background:var(--acc)}
+.card:hover .stack b:nth-child(1){transform:translate(-30px,14px) rotate(-8deg)}
+.card:hover .stack b:nth-child(2){transform:translate(-4px,-2px)}
+.card:hover .stack b:nth-child(3){transform:translate(26px,-8px) rotate(7deg)}
+.two{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;margin-top:36px;align-items:start}
+.panel{background:var(--surf);border:1px solid var(--line);border-radius:18px;padding:26px 28px;transition:border-color .3s}
+.panel:hover{border-color:var(--acc)}
+.panel+.panel{margin-top:18px}
+.panel h3{font-size:19px;margin-bottom:12px}
+.tl{list-style:none;margin:30px 0 0;padding:0 0 0 26px;border-left:2px solid var(--line)}
+.tl li{position:relative;margin-bottom:26px}
+.tl li::before{content:"";position:absolute;left:-34px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--acc);transition:transform .3s,background .3s}
+.tl li:hover::before{transform:scale(1.3);background:var(--acc)}
+.tl strong{display:block;font-family:var(--disp);font-size:19px}
+.tl span{color:var(--mut);font-size:15px}
+.rows{display:grid;gap:14px;margin-top:34px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:14px;background:var(--surf);border:1px solid var(--line);border-radius:16px;padding:18px 22px;text-decoration:none;transition:transform .3s,border-color .3s}
+.row:hover{transform:translateX(6px);border-color:var(--acc)}
+.row small{display:block;color:var(--mut);font-size:13.5px}
+.row b{font-weight:600;overflow-wrap:anywhere}
+form{display:grid;gap:14px;margin-top:34px}
+label{font-weight:600;font-size:15px;display:grid;gap:6px}
+input,textarea{font:inherit;color:var(--ink);background:var(--surf);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;transition:border-color .25s,box-shadow .25s;width:100%}
+input:hover,textarea:hover{border-color:var(--mut)}
+input:focus,textarea:focus{outline:none;border-color:var(--acc);box-shadow:0 0 0 4px color-mix(in srgb,var(--acc) 22%,transparent)}
+textarea{min-height:140px;resize:vertical}
+.hint{font-size:14px;color:var(--mut);margin:0}
+footer{max-width:1080px;margin:0 auto;padding:26px 24px 40px;border-top:1px solid var(--line);color:var(--mut);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media (max-width:820px){.hero,.two{grid-template-columns:1fr}.map{max-width:420px}.bar{flex-direction:column;align-items:flex-start;gap:8px}nav{flex-wrap:wrap}}
+.scene{perspective:1000px;width:100%;aspect-ratio:1;display:grid;place-items:center}
+.strata{position:relative;width:88%;height:88%;transform-style:preserve-3d;transform:rotateX(58deg) rotateZ(-28deg)}
+.layer{position:absolute;inset:0;width:100%;height:100%;transform:translateZ(var(--z));color:var(--acc);overflow:visible;filter:drop-shadow(0 14px 10px color-mix(in srgb,var(--ink) 14%,transparent))}
+.layer path{fill:color-mix(in srgb,var(--acc) 5%,transparent);stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-dasharray:var(--l);stroke-dashoffset:var(--l);animation:draw 2.4s ease forwards}
+.layer path:nth-child(2n){color:var(--acc2)}
+.rotor{margin:18px 0 0;font-weight:500;color:var(--ink)}
+.rotor b{color:var(--acc);font-weight:600}
+.caret{display:inline-block;width:2px;height:1.05em;background:var(--acc);margin-left:3px;vertical-align:-.15em;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+@keyframes in{from{opacity:0;transform:perspective(1200px) rotateX(-9deg) translateY(26px);transform-origin:50% 0}to{opacity:1;transform:none}}
+.card,.panel{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .15s ease-out,border-color .3s,box-shadow .35s}
+.card:hover{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(-6px)}
+.panel:hover{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(-3px)}
+.theme{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--line);background:var(--surf);color:var(--ink);border-radius:999px;padding:8px 16px;font:500 14px var(--body);cursor:pointer;transition:transform .25s,border-color .25s,background .25s}
+.theme:hover{transform:translateY(-2px);border-color:var(--acc)}
+.theme svg{width:18px;height:18px;flex:none;transition:transform .5s}
+.theme:hover svg{transform:rotate(25deg)}
+@media (max-width:820px){.theme{position:absolute;top:12px;right:24px;padding:9px}.theme span{display:none}}
+@media (max-width:820px){.scene{max-width:420px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.map path,.layer path{stroke-dashoffset:0}}
+</style>
+</head>
+<body>
+<header><div class="bar"><a class="logo" href="#home">Abdulrahman Muhammad Lawal</a>
+<nav aria-label="Main"><a href="#home" data-n="home">Home</a><a href="#projects" data-n="projects">Projects</a><a href="#about" data-n="about">About me</a><a href="#contact" data-n="contact">Contact</a></nav>
+<button class="theme" id="tb" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"></svg><span>Dark mode</span></button></div></header>
+<main>
+<section class="page" id="home" data-page="home">
+<div class="hero">
+<div><h1>Product designer with a geologist’s eye for structure.</h1>
+<p class="lead">I design clear digital products in Figma, and my background in geology, GIS and Python shapes how I break down problems.</p>
+<p class="rotor">I work with <b id="rw"></b><span class="caret"></span></p>
+<div class="btns"><a class="btn fill" href="#projects">View projects</a><a class="btn" href="#contact">Get in touch</a></div></div>
+<div class="scene" role="img" aria-label="Layered topographic contour lines that rotate in 3D"><div class="strata" id="strata"></div></div>
+</div>
+<div class="strip" aria-label="Tools"><span class="chip">Figma</span><span class="chip">Canva</span><span class="chip">ArcGIS</span><span class="chip">Python</span><span class="chip">Photopea</span><span class="chip">InShot</span><span class="chip">Microsoft Office</span></div>
+</section>
+
+<section class="page" id="projects" data-page="projects">
+<h2>Projects</h2>
+<p class="lead">Work from my internships, covering product design and brand visuals.</p>
+<div class="grid">
+<article class="card"><div class="thumb"><div class="phone"><i></i><i></i><i></i><i></i></div></div>
+<div class="body"><h3>Medical consultation app</h3><div class="meta">NITDA, Abuja · March – December 2025</div>
+<p>An app design that lets patients consult doctors online and order prescriptions digitally.</p>
+<ul><li>Wireframes for the main patient flows</li><li>Mockups and interactive prototypes</li><li>Visuals that communicate design intent</li></ul>
+<div class="tags"><span>Figma</span><span>Wireframing</span><span>Prototyping</span></div></div></article>
+<article class="card"><div class="thumb"><div class="vid"></div></div>
+<div class="body"><h3>Brand promotional video</h3><div class="meta">Techyscholars, Zaria · March – April 2022</div>
+<p>A promotional video for a brand, made as a project during my graphic design internship.</p>
+<ul><li>Built in Canva and InShot</li><li>Combined graphics design, video editing and marketing</li></ul>
+<div class="tags"><span>Canva</span><span>InShot</span><span>Video editing</span></div></div></article>
+<article class="card"><div class="thumb"><div class="stack"><b></b><b></b><b></b></div></div>
+<div class="body"><h3>Product mockups and prototypes</h3><div class="meta">Techyscholars, Zaria · 2022</div>
+<p>Product mockups and prototype designs created to show how a product looks before it is built.</p>
+<ul><li>Mockups developed with Photopea and Smartmockups</li></ul>
+<div class="tags"><span>Photopea</span><span>Smartmockups</span><span>Graphics design</span></div></div></article>
+</div>
+</section>
+
+<section class="page" id="about" data-page="about">
+<h2>About me</h2>
+<div class="two">
+<div>
+<p class="lead" style="margin-top:0">I’m a creative thinker with a passion for design, based in Abuja.</p>
+<p>I studied geology at Ahmadu Bello University, where I learned to read complex systems and map them clearly. I now use the same habits in product design: break a problem down, structure it, and present it so others can follow.</p>
+<p>At NITDA I worked as a Product Designer and Developer Intern, designing a medical app in Figma. In December 2026 I earned the Beingcert Certified Python Developer certification, adding programming to my design and GIS skills.</p>
+<p>I’m looking to bring fresh ideas to a forward-thinking team.</p>
+<ol class="tl" style="list-style:none">
+<li><strong>Beingcert Certified Python Developer</strong><span>December 2026 · Certification No. B00003775</span></li>
+<li><strong>Product Designer and Developer Intern</strong><span>NITDA, Abuja · March – December 2025</span></li>
+<li><strong>B.Sc. Geology</strong><span>Ahmadu Bello University, Zaria · January 2024</span></li>
+<li><strong>Graphic Designer Intern</strong><span>Techyscholars, Zaria · March – April 2022</span></li>
+</ol></div>
+<div>
+<div class="panel"><h3>Design</h3><div class="strip" style="border:0;margin:0;padding:0"><span class="chip">Product design</span><span class="chip">UI/UX wireframing</span><span class="chip">Prototyping</span><span class="chip">Graphics design</span><span class="chip">Video editing</span></div></div>
+<div class="panel"><h3>Technical</h3><div class="strip" style="border:0;margin:0;padding:0"><span class="chip">Python</span><span class="chip">Product development</span><span class="chip">ArcGIS map digitization</span><span class="chip">Map analysis</span><span class="chip">Microsoft Office</span></div></div>
+<div class="panel"><h3>Certifications</h3><p style="margin:0;font-size:15.5px;color:var(--mut)">Beingcert Certified Python Developer<br>Product Design Advanced<br>Product Design Beginner<br>Product Development<br>NAPE Student Membership</p></div>
+<div class="panel"><h3>Beyond work</h3><p style="margin:0;font-size:15.5px;color:var(--mut)">Gaming and playing football. Languages: English (advanced).</p></div>
+</div></div>
+</section>
+
+<section class="page" id="contact" data-page="contact">
+<h2>Contact</h2>
+<p class="lead">Have a role, project or question? Send a message and I’ll reply by email.</p>
+<div class="two">
+<div class="rows">
+<a class="row" href="mailto:lawalabdulrahman21@gmail.com"><span><small>Email</small><b>lawalabdulrahman21@gmail.com</b></span></a>
+<a class="row" href="tel:+2348141779141"><span><small>Phone</small><b>+234 814 177 9141</b></span></a>
+<div class="row"><span><small>Location</small><b>Abuja, FCT, Nigeria</b></span></div>
+</div>
+<form id="f" novalidate>
+<label>Your name<input id="n" autocomplete="name" required></label>
+<label>Your email<input id="e" type="email" autocomplete="email" required></label>
+<label>Message<textarea id="m" required></textarea></label>
+<button class="btn fill" type="submit">Send message</button>
+<p class="hint" id="h">This opens your email app with the message ready to send.</p>
+</form></div>
+</section>
+</main>
+<footer><span>© 2026 Abdulrahman Muhammad Lawal</span><span>Product design · Python · GIS</span></footer>
+<script>
+var P=["home","projects","about","contact"];
+function route(){var h=(location.hash||"#home").slice(1);if(P.indexOf(h)<0)h="home";
+document.querySelectorAll(".page").forEach(function(s){s.classList.toggle("on",s.id===h)});
+document.querySelectorAll("nav a").forEach(function(a){var on=a.dataset.n===h;a.classList.toggle("on",on);if(on)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+document.title=(h==="home"?"":h.charAt(0).toUpperCase()+h.slice(1)+" | ")+"Abdulrahman Muhammad Lawal";window.scrollTo(0,0)}
+window.addEventListener("hashchange",route);route();
+(function(){var st=document.getElementById("strata"),L=["","","","",""],o="";
+for(var i=0;i<15;i++){var r=18+i*12.5,pts=[],N=72;
+for(var k=0;k<=N;k++){var a=k/N*Math.PI*2,w=1+.16*Math.sin(a*3+i*.5)+.09*Math.sin(a*5-i*.35)+.05*Math.cos(a*2+i*.2);
+pts.push([200+Math.cos(a)*r*w*1.02,200+Math.sin(a)*r*w*.94])}
+var d="M"+pts.map(function(p){return p[0].toFixed(1)+" "+p[1].toFixed(1)}).join("L")+"Z";
+L[i%5]+='<path d="'+d+'" style="--l:1400;animation-delay:'+(i*.08)+'s"/>'}
+st.innerHTML=L.map(function(p,j){return '<svg class="layer" viewBox="0 0 400 400" style="--z:'+((j-2)*44)+'px">'+p+'</svg>'}).join("")})();
+(function(){var r=document.documentElement,b=document.getElementById("tb"),mq=matchMedia("(prefers-color-scheme: dark)"),
+SUN='<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
+MOON='<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>';
+function cur(){return r.getAttribute("data-theme")||(mq.matches?"dark":"light")}
+function sync(){var d=cur()==="dark";b.querySelector("span").textContent=d?"Light mode":"Dark mode";b.setAttribute("aria-label",d?"Switch to light mode":"Switch to dark mode");b.querySelector("svg").innerHTML=d?SUN:MOON}
+try{var s=localStorage.getItem("theme");if(s==="dark"||s==="light")r.setAttribute("data-theme",s)}catch(e){}
+b.addEventListener("click",function(){var n=cur()==="dark"?"light":"dark";r.setAttribute("data-theme",n);try{localStorage.setItem("theme",n)}catch(e){}sync()});
+mq.addEventListener("change",sync);sync()})();
+(function(){var rm=matchMedia("(prefers-reduced-motion: reduce)").matches,st=document.getElementById("strata"),px=0,py=0,a=0,tx=0,ty=0;
+addEventListener("pointermove",function(e){px=e.clientX/innerWidth-.5;py=e.clientY/innerHeight-.5});
+function tick(){a+=rm?0:.12;tx+=(px-tx)*.06;ty+=(py-ty)*.06;
+st.style.transform="rotateX("+(58-ty*30).toFixed(2)+"deg) rotateZ("+(-28+a+tx*40).toFixed(2)+"deg)";
+requestAnimationFrame(tick)}
+tick();
+document.querySelectorAll(".card,.panel").forEach(function(c){
+c.addEventListener("pointermove",function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.setProperty("--rx",(-y*10).toFixed(1)+"deg");c.style.setProperty("--ry",(x*12).toFixed(1)+"deg")});
+c.addEventListener("pointerleave",function(){c.style.setProperty("--rx","0deg");c.style.setProperty("--ry","0deg")})});
+var W=["Figma prototypes","ArcGIS maps","Python code","brand visuals"],wi=0,ci=0,del=false,el=document.getElementById("rw");
+function type(){var w=W[wi];if(rm){el.textContent=w;wi=(wi+1)%W.length;setTimeout(type,2200);return}
+ci+=del?-1:1;el.textContent=w.slice(0,ci);var t=del?35:70;
+if(!del&&ci===w.length){del=true;t=1500}else if(del&&ci===0){del=false;wi=(wi+1)%W.length;t=300}
+setTimeout(type,t)}
+type()})();
+document.getElementById("f").addEventListener("submit",function(ev){ev.preventDefault();
+var n=document.getElementById("n").value.trim(),e=document.getElementById("e").value.trim(),m=document.getElementById("m").value.trim(),h=document.getElementById("h");
+if(!n||!/^\S+@\S+\.\S+$/.test(e)||!m){h.textContent="Enter your name, a valid email and a message, then try again.";return}
+h.textContent="Opening your email app…";
+location.href="mailto:lawalabdulrahman21@gmail.com?subject="+encodeURIComponent("Portfolio enquiry from "+n)+"&body="+encodeURIComponent(m+"\n\nReply to: "+e)});
+</script>
+</body>
+</html>
